@@ -1,0 +1,67 @@
+# 🐍 Python
+
+**pycache**/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+
+# Virtual Environment
+
+venv/
+env/
+ENV/
+
+# Environment Variables
+
+.env
+
+# Logs
+
+*.log
+
+# MacOS
+
+.DS_Store
+
+# VS Code
+
+.vscode/
+
+# PyCharm
+
+.idea/
+
+# Jupyter Notebook
+
+.ipynb_checkpoints/
+
+# Static Generated Images (OPTIONAL)
+
+# Uncomment if you don't want to push generated images
+
+# static/*.png
+
+# Temporary files
+
+*.tmp
+*.swp
+
+# Distribution / packaging
+
+build/
+dist/
+*.egg-info/
+
+# Testing
+
+.coverage
+htmlcov/
+
+# FastAPI cache
+
+*.sqlite3
+
+# Node (if you add frontend later)
+
+node_modules/
